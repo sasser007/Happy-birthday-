@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Night Journey ❤️</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Special+Elite&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="stars"></div>
+    <div class="moon"></div>
+
+    <!-- Story -->
+
+    <main id="story">
+
+        <!-- ========================================= -->
+        <!-- INTRO -->
+        <!-- ========================================= -->
+
+        <section id="intro" class="section active">
+
+            <div class="intro-content">
+
+                <h1>Project Night Journey</h1>
+
+                <p>
+                    Every journey has a destination...
+                    <br>
+                    Ours begins tonight. 🌙
+                </p>
+
+                <button id="startJourney">
+                    Begin Journey
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ========================================= -->
+        <!-- BIRTHDAY -->
+        <!-- ========================================= -->
+
+        <section id="birthday" class="section">
+
+            <div class="hero">
+
+                <span class="station-tag">
+                    Station 01
+                </span>
+
+                <h1 class="birthday-title">
+                    Happy Birthday
+                </h1>
+
+                <h2 class="birthday-name">
+                    Anu ❤️
+                </h2>
+
+                <p class="birthday-message">
+                    Tonight isn't just your birthday...
+                    <br><br>
+                    It's a journey through every smile,
+                    every laugh,
+                    and every beautiful memory we've created together.
+                </p>
+
+                <button id="continueJourney">
+                    Continue Journey →
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ========================================= -->
+        <!-- LETTER -->
+        <!-- ========================================= -->
+
+        <section id="letter" class="section">
+
+            <div class="letter-container">
+
+                <h2 class="letter-heading">
+                    A Letter For You ❤️
+                </h2>
+
+                <div class="letter-paper">
+
+                    <p id="typedLetter"></p>
+
+                    <p id="signature"></p>
+
+                </div>
+
+                <button id="continueToGallery">
+                    Continue Journey →
+                </button>
+
+            </div>
+
+        </section>
+
+       <!-- ========================================= -->
+<!-- GALLERY -->
+<!-- ========================================= -->
+
+<section id="gallery" class="section">
+
+    <div class="gallery-container">
+
+        <span class="station-tag">
+            Station 03
+        </span>
+
+        <h2 class="gallery-heading">
+            Our Journey ❤️
+        </h2>
+
+        <div id="galleryMediaContainer">
+
+            <img
+                id="galleryImage"
+                src=""
+                alt="Memory"
+                style="display:none;">
+
+            <video
+                id="galleryVideo"
+                playsinline
+                controls
+                style="display:none;">
+            </video>
+
+        </div>
+
+        <p id="galleryCaption"></p>
+
+        <button id="continueToFinal">
+            Final Destination →
+        </button>
+
+    </div>
+
+</section>
+
+        <!-- ========================================= -->
+        <!-- FINAL -->
+        <!-- ========================================= -->
+
+        <section id="final" class="section">
+
+            <div class="final-container">
+
+                <span class="station-tag">
+                    Final Station
+                </span>
+
+                <h1 class="final-title">
+                    Happy Birthday, Anu ❤️
+                </h1>
+
+                <p class="final-message">
+                    Thank you for taking this little journey with me.
+                    <br><br>
+                    I hope this birthday brings you happiness,
+                    endless smiles,
+                    and everything you've ever wished for.
+                    <br><br>
+                    No matter what tomorrow brings,
+                    you'll always be one of the most beautiful chapters of my life.
+                    <br><br>
+                    ❤️
+                </p>
+
+                <h2 class="final-signature">
+                    — Jaana
+                </h2>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,466 @@
+/* ==========================================
+   Project Night Journey
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    width:100%;
+    height:100%;
+}
+
+body{
+
+    background:#030712;
+    color:white;
+    overflow:hidden;
+    font-family:"Poppins",sans-serif;
+
+}
+
+/* ==========================================
+   Background
+========================================== */
+
+.stars{
+
+    position:fixed;
+    inset:0;
+
+    background-image:
+        radial-gradient(white 1px,transparent 1px);
+
+    background-size:40px 40px;
+
+    opacity:.18;
+
+    z-index:-2;
+
+}
+
+.moon{
+
+    position:fixed;
+
+    top:60px;
+    right:70px;
+
+    width:140px;
+    height:140px;
+
+    border-radius:50%;
+
+    background:white;
+
+    opacity:.15;
+
+    box-shadow:
+        0 0 60px rgba(255,255,255,.8);
+
+    z-index:-1;
+
+}
+
+/* ==========================================
+   Scene System
+========================================== */
+
+.section{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:60px 30px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+}
+
+.section.active{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+/* ==========================================
+   Intro
+========================================== */
+
+.intro-content{
+
+    text-align:center;
+
+    max-width:700px;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+.intro-content h1{
+
+    font-size:3.5rem;
+
+    margin-bottom:20px;
+
+    font-family:"Cormorant Garamond",serif;
+
+}
+
+.intro-content p{
+
+    color:#dddddd;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+    font-size:1.1rem;
+
+}
+
+/* ==========================================
+   Birthday
+========================================== */
+
+.hero{
+
+    max-width:800px;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+.station-tag{
+
+    color:#FFD369;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    font-size:.9rem;
+
+}
+
+.birthday-title{
+
+    margin-top:20px;
+
+    font-size:4rem;
+
+    font-family:"Cormorant Garamond",serif;
+
+}
+
+.birthday-name{
+
+    font-size:5rem;
+
+    color:#FFD369;
+
+    margin:10px 0 25px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    text-shadow:
+        0 0 20px rgba(255,211,105,.4);
+
+}
+
+.birthday-message{
+
+    color:#dddddd;
+
+    line-height:1.8;
+
+    font-size:1.2rem;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================================
+   Letter
+========================================== */
+
+.letter-container{
+
+    width:90%;
+
+    max-width:900px;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+.letter-heading{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    font-size:3rem;
+
+    font-family:"Cormorant Garamond",serif;
+
+}
+
+.letter-paper{
+
+    position:relative;
+
+    background:#f8f1df;
+
+    color:#2d2d2d;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    min-height:430px;
+
+    line-height:2.1;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.35);
+
+    transform-origin:top;
+
+}
+
+/* Fold Line */
+
+.letter-paper::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:2px;
+
+    background:rgba(0,0,0,.08);
+
+}
+
+#typedLetter{
+
+    white-space:pre-wrap;
+
+    font-family:"Special Elite",monospace;
+
+    font-size:1.05rem;
+
+    line-height:2;
+
+}
+
+#signature{
+
+    margin-top:45px;
+
+    text-align:right;
+
+    font-family:"Caveat",cursive;
+
+    font-size:2.7rem;
+
+    color:#6b3b2b;
+
+    opacity:0;
+
+}
+
+#continueToGallery{
+
+    opacity:0;
+
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+button{
+
+    position:relative;
+
+    z-index:20;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    background:#FFD369;
+
+    color:#111111;
+
+    transition:.35s;
+
+    box-shadow:
+        0 0 25px rgba(255,211,105,.35);
+
+}
+
+button:hover{
+
+    transform:
+        translateY(-5px)
+        scale(1.03);
+
+    box-shadow:
+        0 0 45px rgba(255,211,105,.7);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+    .intro-content h1{
+
+        font-size:2.6rem;
+
+    }
+
+    .birthday-title{
+
+        font-size:3rem;
+
+    }
+
+    .birthday-name{
+
+        font-size:3.7rem;
+
+    }
+
+    .birthday-message{
+
+        font-size:1rem;
+
+    }
+
+    .letter-heading{
+
+        font-size:2rem;
+
+    }
+
+    .letter-paper{
+
+        padding:25px;
+
+        min-height:350px;
+
+    }
+
+    #typedLetter{
+
+        font-size:.9rem;
+
+        line-height:1.8;
+
+    }
+
+    #signature{
+
+        font-size:2rem;
+
+    }
+
+}
+.gallery-container{
+
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+
+}
+
+#galleryMediaContainer{
+
+    width:100%;
+    min-height:450px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+#galleryImage,
+#galleryVideo{
+
+    max-width:100%;
+    max-height:70vh;
+
+    border-radius:18px;
+
+    box-shadow:0 0 40px rgba(255,211,105,.25);
+
+}
+
+#galleryCaption{
+
+    margin-top:20px;
+
+    color:#eee;
+
+    font-size:1.1rem;
+
+}
+
+#continueToFinal{
+
+    margin-top:35px;
+
+    opacity:0;
+
+}
